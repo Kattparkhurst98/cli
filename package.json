@@ -204,7 +204,7 @@
     "eslint-plugin-standard": "^5.0.0",
     "licensee": "^8.2.0",
     "spawk": "^1.7.1",
-    "tap": "^15.0.9"
+    "tap": "^21.1.0"
   },
   "scripts": {
     "dumpconf": "env | grep npm | sort | uniq",
